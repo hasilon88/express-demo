@@ -4,7 +4,9 @@
   "description": "",
   "main": "src/app.js",
   "scripts": {
-    "start": "node src/app.js"
+    "start": "node src/app.js",
+    "dev": "node src/app.js dev",
+    "prod": "node src/app.js production"
   },
   "repository": {
     "type": "git",
